@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Are you cooked?</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+
+    <section id="start-screen">
+        <h1>Are you cooked?</h1>
+        <p class="intro">Let's see whetheryou can survive without AI's help</p>      
+       
+        <div class="start-buttons">
+            <button id="start-btn">Start</button>
+            <button id="dark-mode-btn">Dark Mode</button>
+        </div>
+
+        <section class="features-box">
+            <h2>What to Expect</h2>
+            <ul>
+                <li>Pattern-based questions</li>
+                <li>Number and word logic</li>
+                <li>Things you should definitely know</li>
+                <li>Pain and suffering</li>
+            </ul>
+        </section>
+
+        <p class="fun-note">Did you know? The answer to question 3! is D</p>
+    </section>
+
+
+    <section id="quiz-screen" class="hidden">
+      <p id="progress">Question 1 of 5</p>
+
+        <div class="progress-bar">
+            <div id="progress-fill"></div>
+        </div>
+
+
+      <h2 id="question">Question goes here</h2>
+      <div id="answers"></div>
+      <button id="next-btn" class="hidden">Next</button>
+    </section>
+
+    <section id="result-screen" class="hidden">
+        <h2 id="result-title">Your Result</h2>
+        <p id="score-text"></p>
+        <p id="result-message"></p>
+        <button id="restart-btn">Try Again</button>
+    </section>
+
+    <div id="dark-mode-popup" class="popup hidden">
+        <img id="popup-image" src="cooked.webp" alt="Dark mode image" />
+        <p id="popup-message">Not a good sign</p>
+    </div>
+  </main>
+
+  <audio id="fail-sound" src="Fahhh.mp3"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
